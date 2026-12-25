@@ -1,0 +1,10 @@
+{
+  "name": "SEASONS. \u2014 Grow With Purpose",
+  "short_name": "SEASONS.",
+  "description": "A personal system for sleep, learning, and intentional growth.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b09",
+  "theme_color": "#080b09",
+  "icons": []
+}

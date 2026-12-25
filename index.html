@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b09">
+  <meta name="description" content="SEASONS — grow with purpose. A personal system for sleep, learning, and intentional growth.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>SEASONS.</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="SEASONS home">SEASONS<span>.</span></a>
+      <button class="icon-button" id="settings-open" aria-label="Open settings">☰</button>
+    </header>
+
+    <main id="app">
+      <section class="loading-view">
+        <div class="eyebrow">EVERY SEASON HAS A PURPOSE</div>
+        <h1>Build your<br><em>foundation.</em></h1>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Main navigation" hidden>
+      <button data-tab="home" class="nav-item active"><span>⌂</span><small>Today</small></button>
+      <button data-tab="sleep" class="nav-item"><span>☾</span><small>Sleep</small></button>
+      <button data-tab="learn" class="nav-item"><span>▤</span><small>Learn</small></button>
+      <button data-tab="plan" class="nav-item"><span>◷</span><small>My plan</small></button>
+    </nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

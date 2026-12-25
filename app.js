@@ -14,7 +14,15 @@ let activeTab = "home";
 let onboardingStep = 0;
 
 function loadState(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY))||null}catch(e){return null}}
-function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}
+function save(){
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    return true;
+  } catch (error) {
+    toast("Your plan was created, but this browser could not save it.");
+    return false;
+  }
+}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 function dateKey(d=new Date()){return d.toISOString().slice(0,10)}
